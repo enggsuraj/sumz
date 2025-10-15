@@ -5,7 +5,7 @@ import "./App.css";
 
 const App = () => {
   return (
-    <main>
+    <main className='bg-white dark:bg-gray-900 min-h-screen transition-colors'>
       <div className='main'>
         <div className='gradient' />
       </div>
