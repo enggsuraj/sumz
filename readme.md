@@ -15,9 +15,19 @@
 
 👉 **Summary Generation**: Users can input the URL of a lengthy article, and the web app utilizes AI to provide a concise summary of the article content.
 
+👉 **🌙 Dark Mode**: Toggle between light and dark themes with persistent preference storage.
+
+👉 **📏 Summary Length Control**: Choose from Short (1 paragraph), Medium (3 paragraphs), or Long (5 paragraphs) summary lengths.
+
 👉 **History Saving with Local Storage**: The app includes a history feature, allowing users to save summaries locally, providing a convenient way to revisit and manage their reading history.
 
-👉 **Copy to Clipboard Functionality**: Enables users to easily share or store the summarized content by copying it to their clipboard.
+👉 **🔍 Search History**: Quickly find articles in your history with the built-in search functionality.
+
+👉 **🗑️ History Management**: Delete individual articles or clear all history with one click.
+
+👉 **📋 Copy to Clipboard Functionality**: Copy both article URLs and generated summaries to your clipboard with visual feedback.
+
+👉 **🎉 Toast Notifications**: Real-time feedback for all actions including loading states, success, and error messages.
 
 👉 **Advanced RTK Query API Requests**: Utilizes the advanced capabilities of Redux Toolkit (RTK) Query for making API requests. These requests fire conditionally based on specific criteria, optimizing data fetching and management.
 
